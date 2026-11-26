@@ -1,0 +1,9 @@
+{
+	"release_date":1795677700000,
+	"name":"1.4.4",
+	"format":1,
+	"changes":[
+		"The game will now use corsproxy to fetch the gamedata.zip, and use allorigins if that fails",
+		"- This should *hopefully* fix the gamedata.zip failing to fetch sometimes"
+	]
+}
