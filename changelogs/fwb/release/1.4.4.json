@@ -1,9 +1,10 @@
 {
-	"release_date":1795677700000,
+	"release_date":1795678400000,
 	"name":"1.4.4",
 	"format":1,
 	"changes":[
-		"The game will now use corsproxy to fetch the gamedata.zip, and use allorigins if that fails",
-		"- This should *hopefully* fix the gamedata.zip failing to fetch sometimes"
+		"The game now fetches the gamedata.zip file from embinmc.github.io instead of raw.githubusercontent.com",
+		"The game will now use allorigins to fetch the gamedata.zip if it fails",
+		"This should *hopefully* fix the gamedata.zip failing to fetch sometimes"
 	]
 }
